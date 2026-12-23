@@ -1,8 +1,8 @@
 ---
 title: "ST表"
 description: "区间可重复贡献快速询问"
-categories: ["数据结构"]
-tags: ["倍增", "区间问题"]
+categories: ["计算机算法"]
+tags: ["倍增", "区间问题", "数据结构"]
 update_time: "2026-10-03"
 ---
 
