@@ -2,7 +2,7 @@
 title: "KMP"
 description: "根据模式串前缀信息在文本串中快速检索"
 categories: ["计算机算法"]
-tags: ["前缀", "字符串", "子串匹配"]
+tags: ["前缀", "匹配问题", "字符串"]
 update_time: "2026-08-29"
 ---
 
