@@ -1,9 +1,9 @@
 ---
-title: Z函数
-description: 字符串与其的各后缀串的最长相等前缀
-categories: [计算机算法]
-tags: [前缀, 后缀, 子串匹配]
-update_time: 2026-08-29
+title: "Z函数"
+description: "字符串与其的各后缀串的最长相等前缀"
+categories: ["计算机算法"]
+tags: ["前缀", "后缀", "子串匹配"]
+update_time: "2026-08-29"
 ---
 
 # Z 函数

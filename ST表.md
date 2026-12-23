@@ -1,9 +1,9 @@
 ---
-title: ST表
-description: 区间可重复贡献快速询问
-categories: [数据结构]
-tags: [倍增, 区间问题]
-update_time: 2026-10-03
+title: "ST表"
+description: "区间可重复贡献快速询问"
+categories: ["数据结构"]
+tags: ["倍增", "区间问题"]
+update_time: "2026-10-03"
 ---
 
 # ST 表

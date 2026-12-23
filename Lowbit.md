@@ -1,9 +1,9 @@
 ---
-title: Lowbit
-description: 正整数二进制为一的最小位大小
-categories: [计算机算法]
-tags: [二进制]
-update_time: 2026-08-30
+title: "Lowbit"
+description: "正整数二进制为一的最小位大小"
+categories: ["计算机算法"]
+tags: ["二进制"]
+update_time: "2026-08-30"
 ---
 
 # Lowbit
