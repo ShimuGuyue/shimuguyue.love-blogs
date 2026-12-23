@@ -4,7 +4,6 @@ description: 查询整个字符串的所有回文子串
 categories: [计算机算法]
 tags: [回文, 字符串]
 update_time: 2026-08-29
-file_name: Mancher
 ---
 
 # Manacher

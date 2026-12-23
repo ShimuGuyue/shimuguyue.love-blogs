@@ -4,7 +4,6 @@ description: 根据模式串前缀信息在文本串中快速检索
 categories: [计算机算法]
 tags: [前缀, 字符串, 子串匹配]
 update_time: 2026-08-29
-file_name: KMP
 ---
 
 # KMP
